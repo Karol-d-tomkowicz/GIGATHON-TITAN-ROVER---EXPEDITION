@@ -1,0 +1,59 @@
+{
+    "zdarzenia_na_polu": [
+        {"opis": "Odnaleziono porzuconą stację zasilania (+20 energii)", "klucz": "szansa_stacja", "efekt": {"energia": 20}, "wygrana": false},
+        {"opis": "Wjechano w gęstą burzę pyłową! Uszkodzenia układu (-20 HP)", "klucz": "szansa_burza", "efekt": {"hp": -20}, "wygrana": false},
+        {"opis": "Burza azotowa uszkodziła osłonę (-15 HP)", "klucz": "szansa_burza_azotowa", "efekt": {"hp": -15}, "wygrana": false},
+        {"opis": "Łazik wjechał na stromą skarpę (-20 energii)", "klucz": "szansa_stroma_skarpa", "efekt": {"energia": -20}, "wygrana": false},
+        {"opis": "Dotarto do punktu docelowego - źródło sygnału SOS (koniec gry - wygrana)", "klucz": "szansa_sos", "efekt": {}, "wygrana": true}
+    ],
+    "zdarzenia_losowe": [
+        {"opis": "Nagły spadek napięcia w akumulatorach (-15 energii)", "klucz": "szansa_awaria", "efekt": {"energia": -15}},
+        {"opis": "Mikrometeoryt uderzył w czujnik (-15 HP)", "klucz": "szansa_meteoryt", "efekt": {"hp": -15}},
+        {"opis": "Akumulatory doładowane od ogniw słonecznych (+10 energii)", "klucz": "szansa_doladowanie", "efekt": {"energia": 10}},
+        {"opis": "Automatyczna naprawa kadłuba (+10 HP)", "klucz": "szansa_automatyczna_naprawa", "efekt": {"hp": 10}}
+    ],
+    "ŁATWY": {
+        "szansa_stacja": 20,
+        "szansa_burza": 5,
+        "szansa_burza_azotowa": 5,
+        "szansa_stroma_skarpa": 4,
+        "szansa_awaria": 5,
+        "szansa_sos": 3,
+        "szansa_meteoryt": 3,
+        "szansa_doladowanie": 7,
+        "szansa_automatyczna_naprawa": 8
+    },
+    "ŚREDNI": {
+        "szansa_stacja": 15,
+        "szansa_burza": 12,
+        "szansa_burza_azotowa": 10,
+        "szansa_stroma_skarpa": 8,
+        "szansa_awaria": 10,
+        "szansa_sos": 3,
+        "szansa_meteoryt": 7,
+        "szansa_doladowanie": 7,
+        "szansa_automatyczna_naprawa": 8
+    },
+    "TRUDNY": {
+        "szansa_stacja": 10,
+        "szansa_burza": 20,
+        "szansa_burza_azotowa": 18,
+        "szansa_stroma_skarpa": 15,
+        "szansa_awaria": 20,
+        "szansa_sos": 3,
+        "szansa_meteoryt": 12,
+        "szansa_doladowanie": 4,
+        "szansa_automatyczna_naprawa": 5
+    },
+    "MISTRZOWSKI": {
+        "szansa_stacja": 5,
+        "szansa_burza": 22,
+        "szansa_burza_azotowa": 18,
+        "szansa_stroma_skarpa": 15,
+        "szansa_awaria": 25,
+        "szansa_sos": 3,
+        "szansa_meteoryt": 15,
+        "szansa_doladowanie": 2,
+        "szansa_automatyczna_naprawa": 3
+    }
+}
